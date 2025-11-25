@@ -1,0 +1,10 @@
+name: app_architecture_showcase
+description: A showcase of app architecture patterns
+publish_to: none
+environment:
+  sdk: ^3.7.2
+workspace:
+  - app
+  - packages/domain
+  - packages/datasource
+  - packages/services
